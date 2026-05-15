@@ -1,25 +1,31 @@
-import logo from './logo.svg';
-import './App.css';
+import React from 'react'
+import Navbar from './components/Navbar/Navbar'
+import HeroSection from './components/HeroSection/HeroSection'
+import CategorySection from './components/CategorySection/CategorySection'
+import ProductSection from './components/ProductSection/ProductSection'
+import PharmacySection from './components/PharmacySection/PharmacySection'
+import VehicleSection from './components/VehicalSection/VehicleSection'
+import TravelSection from './components/TravelSection/TravelSection'
+import VendorSection from './components/VendorSection/VendorSection'
+import Footer from './components/FooterSection/Footer'
+import WhyChooseUs from './components/WhyChooseUs/WhyChooseUs'
 
-function App() {
+const App = () => {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div className='App'>
+      <Navbar/>
+      <HeroSection/>
+      <CategorySection/>
+      <ProductSection/>
+      <PharmacySection/>
+      <VehicleSection/>
+      <TravelSection/>
+      <VendorSection/>
+      <WhyChooseUs/>
+      <Footer/>
     </div>
-  );
+  )
 }
 
-export default App;
+export default App
+

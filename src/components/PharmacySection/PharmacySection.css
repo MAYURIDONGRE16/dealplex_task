@@ -1,0 +1,185 @@
+.pharmacy-section{
+    padding:70px 0;
+    background:#f4fff7;
+}
+
+.pharmacy-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:35px;
+}
+
+.pharmacy-header h2{
+    font-size:38px;
+    color:#1f2937;
+    font-weight:700;
+}
+
+.pharmacy-header p{
+    color:#6b7280;
+    margin-top:6px;
+}
+
+.pharmacy-view-btn{
+    background:#16a34a;
+    color:white;
+    border:none;
+    padding:12px 22px;
+    border-radius:12px;
+    cursor:pointer;
+    font-weight:600;
+    transition:0.3s;
+}
+
+.pharmacy-view-btn:hover{
+    background:#15803d;
+}
+
+.pharmacy-cards{
+    display:grid;
+    grid-template-columns:repeat(5,1fr);
+    gap:22px;
+}
+
+.pharmacy-card{
+    background:white;
+    border-radius:22px;
+    overflow:hidden;
+    border:1px solid #e5e7eb;
+    box-shadow:0 8px 25px rgba(0,0,0,0.07);
+    transition:0.4s;
+    min-height:560px;
+}
+
+.pharmacy-card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 15px 35px rgba(0,0,0,0.15);
+}
+
+.pharmacy-top{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px;
+}
+
+.pharmacy-discount{
+    background:#16a34a;
+    color:white;
+    font-size:12px;
+    font-weight:600;
+    padding:8px 10px;
+    border-radius:10px;
+}
+
+.pharmacy-heart{
+    font-size:22px;
+    color:#9ca3af;
+    cursor:pointer;
+}
+
+.pharmacy-heart:hover{
+    color:red;
+}
+
+/* UPDATED IMAGE SECTION */
+.pharmacy-image-box{
+    height:220px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+}
+
+.pharmacy-image-box img{
+    max-width:85%;
+    max-height:180px;
+    width:auto;
+    height:auto;
+    object-fit:contain;
+    transition:0.4s;
+}
+
+.pharmacy-card:hover img{
+    transform:scale(1.08);
+}
+
+.pharmacy-info{
+    padding:24px;
+}
+
+.pharmacy-rating{
+    color:#f59e0b;
+    margin-bottom:10px;
+    font-size:14px;
+}
+
+.pharmacy-info h3{
+    font-size:18px;
+    margin-bottom:8px;
+    color:#111827;
+}
+
+.pharmacy-qty{
+    color:#6b7280;
+    margin-bottom:16px;
+    font-size:14px;
+}
+
+.pharmacy-price{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    margin-bottom:18px;
+}
+
+.pharmacy-new-price{
+    font-size:24px;
+    color:#16a34a;
+    font-weight:700;
+}
+
+.pharmacy-old-price{
+    color:#9ca3af;
+    text-decoration:line-through;
+}
+
+.pharmacy-btn{
+    width:100%;
+    padding:13px;
+    border:none;
+    background:#16a34a;
+    color:white;
+    border-radius:12px;
+    font-size:15px;
+    font-weight:600;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.pharmacy-btn:hover{
+    background:#15803d;
+}
+
+@media(max-width:1200px){
+    .pharmacy-cards{
+        grid-template-columns:repeat(3,1fr);
+    }
+}
+
+@media(max-width:768px){
+    .pharmacy-cards{
+        grid-template-columns:repeat(1,1fr);
+    }
+
+    .pharmacy-header{
+        flex-direction:column;
+        align-items:flex-start;
+        gap:15px;
+    }
+
+    .pharmacy-header h2{
+        font-size:30px;
+    }
+}
